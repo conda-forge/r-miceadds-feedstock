@@ -1,15 +1,15 @@
-{% set version = "3.20-10" %}
+{% set version = "3.21-8" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-miceadds
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/miceadds_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/miceadds/miceadds_{{ version }}.tar.gz
-  sha256: b980f102c4ebafcbce8d58559310c1efb69fb2dfbd719de170ef1e051a67f188
+  sha256: ca27290fe6bb811783e31b52cdc4716261ae55caea5268c6a6ff2118bbe37faa
 
 build:
   number: 0
